@@ -81,7 +81,7 @@
             "name": "Cosa succede quando esce una nuova patch ufficiale di LOTRO?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Tutti i testi invariati restano in italiano e solo le frasi aggiunte o modificate da Standing Stone Games restano temporaneamente in inglese finché non pubblichiamo l'aggiornamento. Appena esce, apri Vesper LotRO Patcher e clicca Aggiorna Traduzione Italiana."
+              "text": "Tutti i testi invariati restano in italiano e solo le frasi aggiunte o modificate da Standing Stone Games restano temporaneamente in inglese finché non pubblichiamo l'aggiornamento. Dalla versione 1.7.0 Vesper rileva in meno di un secondo le sole sezioni toccate da SSG e le riallinea rapidamente: apri il Patcher e clicca Aggiorna Traduzione Italiana."
             }
           },
           {
@@ -204,7 +204,7 @@
               Scarica per Windows x64 (.exe)
             </a>
             <a class="btn btn-glass" href="https://github.com/dylantorresin/vesper-lotro-patcher/releases/latest" target="_blank" rel="noopener noreferrer">
-              MSI &amp; SHA-256
+              Release &amp; SHA-256
             </a>
             <a class="btn btn-discord" href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">
               Discord
@@ -257,10 +257,10 @@
             <div class="mockup-modules">
               <label class="mockup-row is-locked">
                 <span class="mockup-check">
-                  <input type="checkbox" checked disabled data-module="texts" data-mb="38" />
+                  <input type="checkbox" checked disabled data-module="texts" data-mb="36.13" />
                   <span>
                     <strong>Testi di gioco <small class="pill-inline">Base</small></strong>
-                    <span class="row-meta">717.151 righe: missioni, abilità, oggetti · ~38 MB</span>
+                    <span class="row-meta">717.151 righe: missioni, abilità, oggetti · ~36 MB</span>
                   </span>
                 </span>
                 <span class="badge badge-ok">100%</span>
@@ -268,10 +268,10 @@
 
               <label class="mockup-row">
                 <span class="mockup-check">
-                  <input type="checkbox" class="js-mod-toggle" checked data-module="screens" data-mb="18" />
+                  <input type="checkbox" class="js-mod-toggle" checked data-module="screens" data-mb="1.11" />
                   <span>
                     <strong>Schermate di caricamento</strong>
-                    <span class="row-meta">11 / 11 schermate localizzate · ~18 MB</span>
+                    <span class="row-meta">11 / 11 schermate localizzate · ~1,1 MB</span>
                   </span>
                 </span>
                 <span class="badge badge-ok">100%</span>
@@ -279,10 +279,10 @@
 
               <label class="mockup-row">
                 <span class="mockup-check">
-                  <input type="checkbox" class="js-mod-toggle" checked data-module="maps" data-mb="42" />
+                  <input type="checkbox" class="js-mod-toggle" checked data-module="maps" data-mb="17.12" />
                   <span>
                     <strong>Mappe regionali</strong>
-                    <span class="row-meta">36 / 218 mappe della Terra di Mezzo · ~42 MB</span>
+                    <span class="row-meta">36 / 218 mappe della Terra di Mezzo · ~17 MB</span>
                   </span>
                 </span>
                 <span class="badge badge-gold">16,5%</span>
@@ -290,7 +290,7 @@
 
               <label class="mockup-row">
                 <span class="mockup-check">
-                  <input type="checkbox" class="js-mod-toggle" data-module="videos" data-mb="1157" />
+                  <input type="checkbox" class="js-mod-toggle" data-module="videos" data-mb="1152.3" />
                   <span>
                     <strong>Video localizzati (.bik)</strong>
                     <span class="row-meta">55 / 85 filmati razze e storia · ~1,13 GB</span>
@@ -302,7 +302,7 @@
 
             <div class="window-footer">
               <div id="mockup-summary" class="mockup-summary" aria-live="polite">
-                Pacchetto selezionato: <strong>3 moduli</strong> · ~98 MB
+                Pacchetto selezionato: <strong>3 moduli</strong> · ~54 MB
               </div>
               <a id="mockup-download-btn" class="btn btn-primary btn-block" href="https://github.com/dylantorresin/vesper-lotro-patcher/releases/download/v1.7.0/Vesper.LotRO.Patcher_1.7.0_x64-setup.exe">
                 Scarica Vesper Patcher (.exe)
@@ -491,9 +491,9 @@
             </div>
 
             <ul class="bento-highlights">
-              <li><strong>Aggiornamenti delta rapidi:</strong> le future revisioni scaricano ed applicano solo i blocchi cambiati in pochi secondi.</li>
+              <li><strong>Ripristino istantaneo post-patch (<span class="mono">v1.7.0</span>):</strong> rileva in &lt; 1 secondo le sole sezioni toccate da SSG dopo una patch ufficiale e riallinea rapidamente solo quei blocchi.</li>
               <li><strong>Zero sovrascritture silenziose:</strong> verifica zero-overlap sui subfile prima dello swap atomico.</li>
-              <li><strong>Rilevamento automatico:</strong> compatibile con installazione Steam e launcher Standing Stone Games.</li>
+              <li><strong>Rilevamento automatico:</strong> individua da solo Steam multi-disco e Registro di Windows per launcher ufficiale Standing Stone Games.</li>
             </ul>
           </article>
 
@@ -867,7 +867,7 @@
           <li class="timeline-step">
             <span class="step-medallion" aria-hidden="true">01</span>
             <h3>Scarica l'installer</h3>
-            <p>Scarica <span class="mono file-token">Vesper.LotRO.Patcher_1.7.0_x64-setup.exe</span> (oppure il pacchetto <span class="mono">.msi</span> dalla pagina Release).</p>
+            <p>Scarica <span class="mono file-token">Vesper.LotRO.Patcher_1.7.0_x64-setup.exe</span> (con impronta verificabile in <span class="mono">SHA256SUMS-installers.txt</span>).</p>
           </li>
 
           <li class="timeline-step">
@@ -924,7 +924,7 @@
           <details class="faq-item">
             <summary>Cosa succede quando esce una nuova patch ufficiale di LOTRO?</summary>
             <div class="faq-answer">
-              <p>Tutti i testi invariati restano in italiano e solo le frasi aggiunte o modificate da Standing Stone Games restano temporaneamente in inglese finché non pubblichiamo l'aggiornamento. Appena esce, apri Vesper LotRO Patcher e clicca <strong>Aggiorna Traduzione Italiana</strong>.</p>
+              <p>Tutti i testi invariati restano in italiano e solo le frasi aggiunte o modificate da Standing Stone Games restano temporaneamente in inglese finché non pubblichiamo l'aggiornamento. Dalla versione <strong>1.7.0</strong> Vesper rileva in meno di un secondo le sole sezioni toccate da SSG e le riallinea rapidamente: apri il Patcher e clicca <strong>Aggiorna Traduzione Italiana</strong>.</p>
             </div>
           </details>
 

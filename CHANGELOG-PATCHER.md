@@ -9,7 +9,14 @@ Storico delle versioni dell'applicazione desktop **Vesper LotRO Patcher**, dalla
 
 ## Versioni rilasciate
 
-### `v1.6.4` *(29 novembre 2026 — versione attuale)*
+### `v1.7.0` *(29 novembre 2026 — versione attuale)*
+- **Riconciliazione rapida dopo gli aggiornamenti di LOTRO**: quando Standing Stone Games pubblica un hotfix o una patch parziale, il patcher individua i soli file toccati (`SubFileWipeDetector`) e riallinea in pochi secondi sia il backup inglese sia la traduzione italiana senza riscrivere l'intero archivio.
+- **Rilevamento automatico potenziato + blocco doppia finestra**: individua automaticamente installazioni LOTRO da Registry Windows e librerie Steam su qualsiasi disco (`libraryfolders.vdf`), impedendo inoltre di avviare due copie parallele del patcher sullo stesso archivio.
+- **Protezione strutturale e rollback esatto**: l'Update Guard esteso alla struttura degli argomenti (`SourceDigest`) protegge il client da discrepanze dopo le patch ufficiali e garantisce un ripristino bit-a-bit ancora più solido.
+- **Interfaccia `Giocatore` rinnovata e Impostazioni in un clic**: layout responsivo a tutta finestra, nuovi sfondi atmosferici dedicati per **Giocatore** e **Traduttori** e impostazioni accessibili dall'icona **`⚙`** in alto a destra con pulsante diretto **`Apri cartella`** per backup locali e log.
+- **Area Traduttori**: aggiunto il riferimento ufficiale francese (SSG) in lettura nell'editor e nel dettaglio bozze per supportare l'allineamento grammaticale.
+
+### `v1.6.4` *(29 novembre 2026)*
 - **Schermate di caricamento pienamente compatibili con Steam e Windows UAC (`11/11 · 100%`)**: le schermate in italiano vengono ora installate nella cartella dedicata `raw/it/logo/` senza protezione *Sola lettura*, lasciando intatta `raw/en/logo/`. Elimina la chiusura/riapertura automatica del launcher, i popup Amministratore e la perdita dello stato «In gioco» su Steam, senza dover aggiungere parametri manuali.
 - **Migrazione automatica in 1 clic**: chi arrivava dalla `v1.6.0`–`v1.6.3` trova il badge *Aggiornamento richiesto* e migra in un clic ripristinando e sbloccando automaticamente i file originali inglesi.
 - **Video introduttivo collegato in italiano**: quando il modulo *Video in italiano* è attivo, anche il filmato introduttivo all'avvio del gioco punta direttamente alla versione italiana (sincronizzazione istantanea per chi ha già i video installati, senza riscaricare `1,2 GB`).

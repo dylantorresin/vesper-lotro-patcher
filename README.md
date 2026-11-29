@@ -1,40 +1,46 @@
-# Vesper LotRO Patcher — Traduzione Italiana LOTRO
+# LotRO Italia — Traduzione Italiana di LOTRO
 
-Installa e aggiorna la traduzione italiana non ufficiale di **The Lord of the Rings Online (LOTRO)** in 1 clic (**canone Alliata/Principe**).
+**LotRO Italia** è il progetto indipendente e gratuito della community italiana dedicato alla traduzione in italiano di **The Lord of the Rings Online** (*Il Signore degli Anelli Online*), nel rispetto dei nomi storici della traduzione letteraria di **Vittoria Alliata** e **Quirino Principe**.
 
-> 🌐 **Sito ufficiale, Glossario V3.2 & Guide**: **[lotroitalia.it](https://lotroitalia.it/)** ([Guida Steam/SSG](https://lotroitalia.it/guida-installazione/) · [Canone & Moduli](https://lotroitalia.it/canone-e-moduli/) · [Glossario V3.2](https://lotroitalia.it/glossario-lotro/) · [Comandi /](https://lotroitalia.it/comandi-chat/) · [Trasparenza & Privacy](https://lotroitalia.it/trasparenza-e-privacy/))  
+La traduzione copre **missioni, dialoghi, interfaccia, abilità e oggetti**, oltre a **schermate di caricamento**, **mappe regionali** e **filmati localizzati**. Per installarla e tenerla aggiornata su Windows in 1 clic — sia su **Steam** sia sul **launcher ufficiale** — usiamo il nostro strumento gratuito **Vesper LotRO Patcher**, ospitato in questo repository di rilascio.
+
+> 🌐 **Sito ufficiale LotRO Italia**: **[lotroitalia.it](https://lotroitalia.it/)** — [Guida all'installazione](https://lotroitalia.it/guida-installazione/) · [Canone & Moduli](https://lotroitalia.it/canone-e-moduli/) · [Glossario EN ↔ IT](https://lotroitalia.it/glossario-lotro/) · [Comandi Chat `/`](https://lotroitalia.it/comandi-chat/) · [Trasparenza & Privacy](https://lotroitalia.it/trasparenza-e-privacy/)
+>
 > 💛 **Un ringraziamento speciale a Freemont!** Ha condiviso con il progetto oltre **380.000 traduzioni**: gran parte del testo italiano che leggi in gioco è merito anche suo.
-
-> 📜 **[Changelog Traduzione (`CHANGELOG-TRADUZIONE.md`)](CHANGELOG-TRADUZIONE.md)** · 🛠️ **[Changelog Patcher (`CHANGELOG-PATCHER.md`)](CHANGELOG-PATCHER.md)** — revisioni dei testi in gioco (`U50.2 r1` → `r10`), segnalazioni aperte e novità dell'app Windows (`v1.7.0`).
 
 ---
 
-## Come si usa (4 passi)
+## Installazione in 1 clic con Vesper LotRO Patcher
 
-1. Vai in **[Releases](https://github.com/dylantorresin/vesper-lotro-patcher/releases)** e scarica `Vesper LotRO Patcher ... x64-setup.exe`.
-2. Avvia l'installer *(se compare l'avviso blu Windows SmartScreen, clicca **Ulteriori informazioni → Esegui comunque**)*.
+**Vesper LotRO Patcher** è il programma gratuito di **LotRO Italia** che installa, aggiorna e ripristina la traduzione sul tuo PC senza dover toccare file a mano:
+
+1. Scarica l'installer dalla pagina **[Releases](https://github.com/dylantorresin/vesper-lotro-patcher/releases)** (`Vesper.LotRO.Patcher_..._x64-setup.exe`).
+2. Avvia l'installer su Windows *(se compare l'avviso blu Windows SmartScreen, clicca **Ulteriori informazioni → Esegui comunque**)*.
 3. **Chiudi completamente LOTRO e il launcher ufficiale**.
-4. Apri **Vesper LotRO Patcher** (trova LOTRO in automatico; usa **Cambia...** solo se il gioco è in una cartella personalizzata), scegli i contenuti che vuoi (**Testi di gioco**, **Schermate di caricamento**, **Mappe in italiano** e l'opzionale **Video in italiano**) e clicca **Installa Traduzione Italiana**. Quando ha finito, avvia LOTRO!
+4. Apri **Vesper LotRO Patcher** (trova LOTRO in automatico; usa **Cambia...** solo se il gioco è in una cartella personalizzata), scegli i contenuti che desideri (**Testi di gioco**, **Schermate di caricamento**, **Mappe in italiano** e l'opzionale **Video in italiano**) e clicca **Installa Traduzione Italiana**. Quando ha finito, avvia LOTRO!
 
 ---
 
 ## Domande veloci
 
+- **Funziona con Steam e con il launcher ufficiale?**  
+  Sì, Vesper rileva automaticamente entrambe le installazioni di LOTRO su Windows 10 e Windows 11 (64-bit).
 - **Cosa succede quando esce una patch ufficiale di LOTRO?**  
-  I testi invariati restano in italiano e le sole frasi nuove restano in inglese finché non pubblichiamo l'aggiornamento. Appena esce, apri il Patcher e premi **Aggiorna Traduzione Italiana**.
+  I testi invariati restano in italiano e le sole frasi nuove restano temporaneamente in inglese finché non pubblichiamo l'aggiornamento. Appena esce, apri Vesper e clicca **Aggiorna Traduzione Italiana**.
 - **Posso tornare al gioco originale in inglese?**  
-  Sì, in qualsiasi momento con un clic su **Ripristina file inglesi originali** nel riquadro dedicato della scheda **Giocatore**.
+  Sì, in qualsiasi momento con un clic su **Ripristina file inglesi originali** nella scheda **Giocatore**.
 - **Serve registrarsi o creare un account?**  
-  No. La scheda **Traduttori** è riservata allo staff; per giocare basta la prima schermata.
+  No. Per giocare basta la prima schermata; la scheda **Traduttori** è riservata allo staff.
 
 ---
 
-## Community e Supporto
+## Aggiornamenti, Community e Supporto
 
-- **Canale Discord LOTRO Italia**: https://discord.gg/KpAYHHsrzV
-- **Supporta il progetto su PayPal** *(facoltativo, il progetto resta gratuito)*: https://paypal.me/DylanTorresin
-- **Segnala un errore o un refuso**: apri una segnalazione su Discord o in **[Issues](https://github.com/dylantorresin/vesper-lotro-patcher/issues)**.
+- **Novità e cronologia**: [Changelog Traduzione](CHANGELOG-TRADUZIONE.md) · [Changelog Vesper Patcher](CHANGELOG-PATCHER.md)
+- **Community Discord LotRO Italia**: https://discord.gg/KpAYHHsrzV
+- **Segnala un errore o un refuso**: scrivici su Discord oppure apri una segnalazione in **[Issues](https://github.com/dylantorresin/vesper-lotro-patcher/issues)**
+- **Supporta il progetto su PayPal** *(facoltativo, il progetto resta sempre gratuito)*: https://paypal.me/DylanTorresin
 
 ---
 
-*Progetto fan-made gratuito e non affiliato a Standing Stone Games / Middle-earth Enterprises.*
+*LotRO Italia è un progetto fan-made indipendente, gratuito e non affiliato a Standing Stone Games o Middle-earth Enterprises.*

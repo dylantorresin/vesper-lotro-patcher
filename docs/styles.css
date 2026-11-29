@@ -1608,6 +1608,7 @@ h3 {
   height: 64px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-gold);
+  object-fit: cover;
   flex-shrink: 0;
 }
 

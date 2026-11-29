@@ -9,7 +9,12 @@ Storico delle versioni dell'applicazione desktop **Vesper LotRO Patcher**, dalla
 
 ## Versioni rilasciate
 
-### `v1.6.3` *(27 novembre 2026 — versione attuale)*
+### `v1.6.4` *(29 novembre 2026 — versione attuale)*
+- **Schermate di caricamento pienamente compatibili con Steam e Windows UAC (`11/11 · 100%`)**: le schermate in italiano vengono ora installate nella cartella dedicata `raw/it/logo/` senza protezione *Sola lettura*, lasciando intatta `raw/en/logo/`. Elimina la chiusura/riapertura automatica del launcher, i popup Amministratore e la perdita dello stato «In gioco» su Steam, senza dover aggiungere parametri manuali.
+- **Migrazione automatica in 1 clic**: chi arrivava dalla `v1.6.0`–`v1.6.3` trova il badge *Aggiornamento richiesto* e migra in un clic ripristinando e sbloccando automaticamente i file originali inglesi.
+- **Video introduttivo collegato in italiano**: quando il modulo *Video in italiano* è attivo, anche il filmato introduttivo all'avvio del gioco punta direttamente alla versione italiana (sincronizzazione istantanea per chi ha già i video installati, senza riscaricare `1,2 GB`).
+
+### `v1.6.3` *(27 novembre 2026)*
 - **Scheda `Giocatore` rinnovata**:
   - Nuova guida integrata e ricercabile dei **comandi chat `/`** in inglese (con spiegazione in italiano), utili per interfaccia, plugin, gruppi e utilità senza dover tradurre i comandi in gioco.
   - Nuovo riquadro di emergenza **«Il client non si avvia o vuoi tornare in inglese?»** attorno al pulsante `Ripristina file inglesi originali` e sezione tecnica rinominata in **`Statistiche per nerd`**.

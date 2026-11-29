@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guida Comandi Chat / ed Emote LOTRO | LOTRO Italia</title>
+  <meta name="description" content="Cerca e copia in 1 clic i comandi chat / di The Lord of the Rings Online: interfaccia (/ui layout), plugin Lua (/plugins), gruppi, Confraternita e 268 emote in inglese." />
+  <link rel="canonical" href="https://lotroitalia.it/comandi-chat/" />
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="../assets/lotro-italia-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:site_name" content="LOTRO Italia — Vesper LotRO Patcher" />
+  <meta property="og:title" content="Guida Comandi Chat / ed Emote LOTRO — LOTRO Italia" />
+  <meta property="og:description" content="Tutti i comandi chat / di LOTRO restano in inglese per compatibilità 100% con macro e plugin Lua. Cerca e copia subito il comando giusto." />
+  <meta property="og:url" content="https://lotroitalia.it/comandi-chat/" />
+  <meta property="og:image" content="https://lotroitalia.it/assets/og-banner.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guida Comandi Chat / ed Emote LOTRO — LOTRO Italia" />
+  <meta name="twitter:description" content="Comandi slash / ed emote in inglese spiegati in italiano con copia 1-clic." />
+  <meta name="twitter:image" content="https://lotroitalia.it/assets/og-banner.jpg" />
+
+  <link rel="stylesheet" href="../styles.css" />
+  <script defer src="../app.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://lotroitalia.it/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Comandi Chat /",
+        "item": "https://lotroitalia.it/comandi-chat/"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../">
+        <img class="brand-logo" src="../assets/lotro-italia-logo.png" alt="Logo LOTRO Italia" width="44" height="44" />
+        <span class="brand-text">
+          <span class="brand-title">LOTRO Italia</span>
+          <span class="brand-subtitle">Vesper Patcher</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <a class="nav-link" href="../canone-e-moduli/">Canone &amp; Moduli</a>
+        <a class="nav-link" href="../glossario-lotro/">Glossario</a>
+        <a class="nav-link is-active" href="./" aria-current="page">Comandi /</a>
+        <a class="nav-link" href="../guida-installazione/">Guida &amp; FAQ</a>
+        <a class="nav-link" href="../privacy-e-termini/">Note &amp; Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-discord btn-sm header-desktop-cta" href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a id="header-download-btn" class="btn btn-primary btn-sm" href="https://github.com/dylantorresin/vesper-lotro-patcher/releases/download/v1.7.0/Vesper.LotRO.Patcher_1.7.0_x64-setup.exe">Scarica</a>
+        <button id="mobile-menu-btn" class="icon-btn mobile-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Apri menu di navigazione">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <nav aria-label="Menu mobile">
+          <a class="mobile-nav-link" href="../">Home &amp; Download</a>
+          <a class="mobile-nav-link" href="../canone-e-moduli/">Canone &amp; Moduli</a>
+          <a class="mobile-nav-link" href="../glossario-lotro/">Glossario V3.2</a>
+          <a class="mobile-nav-link" href="./">Comandi Chat /</a>
+          <a class="mobile-nav-link" href="../guida-installazione/">Guida &amp; FAQ</a>
+          <a class="mobile-nav-link" href="../privacy-e-termini/">Note Legali &amp; Privacy</a>
+        </nav>
+        <div class="mobile-nav-ctas">
+          <a class="btn btn-discord" href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Community Discord</a>
+          <a class="btn btn-primary" href="https://github.com/dylantorresin/vesper-lotro-patcher/releases/download/v1.7.0/Vesper.LotRO.Patcher_1.7.0_x64-setup.exe">Scarica Patcher (.exe)</a>
+        </div>
+      </div>
+    </div>
+    <div class="tricolour-rule" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Percorso pagina">
+          <a href="../">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Comandi Chat /</span>
+        </nav>
+        <h1>Guida Comandi Chat <span class="mono">/</span> ed Emote</h1>
+        <p class="page-hero-lead">
+          Nella nostra traduzione tutti i comandi <span class="mono">/</span> e tutti i <strong>268 emote</strong> restano in inglese grazie alla guardia automatica in compilazione: puoi usare liberamente guide internazionali, macro e plugin Lua mentre i messaggi di risposta appaiono in italiano.
+        </p>
+      </div>
+    </section>
+
+    <section id="comandi" class="section commands-section" aria-labelledby="comandi-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Sempre Compatibili</p>
+          <h2 id="comandi-title">Cerca e copia i comandi essenziali</h2>
+          <p class="section-sub">Trova subito il comando che ti serve e copialo con un clic (la stessa guida ricercabile è inclusa offline dentro <strong>Vesper LotRO Patcher</strong>).</p>
+        </div>
+
+        <div class="cmd-toolbar">
+          <div class="cmd-search-wrap">
+            <svg class="search-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="cmd-search" class="cmd-input" type="search" placeholder="Cerca comando o parola (es. layout, stuck, plugin, kinship)..." aria-label="Cerca comando chat" autocomplete="off" />
+          </div>
+
+          <div class="cmd-filters" role="group" aria-label="Filtra per categoria comando">
+            <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">Tutti (26)</button>
+            <button class="filter-pill" type="button" data-filter="interfaccia" aria-pressed="false">Interfaccia &amp; Plugin (7)</button>
+            <button class="filter-pill" type="button" data-filter="gruppi" aria-pressed="false">Gruppi &amp; RP (10)</button>
+            <button class="filter-pill" type="button" data-filter="utilita" aria-pressed="false">Utilità &amp; Emote (9)</button>
+          </div>
+
+          <div id="cmd-count" class="cmd-count" aria-live="polite">26 comandi visualizzati</div>
+        </div>
+
+        <div id="cmd-list" class="cmd-list">
+          <article class="cmd-row" data-cat="interfaccia" data-search="/ui layout save &lt;nome&gt; salva la posizione attuale di barre, finestre e chat in un profilo. /ui layout load /ui layout save mio_layout interfaccia plugin">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/ui layout save &lt;nome&gt;</code>
+                <span class="cmd-cat-tag">Interfaccia e Plugin</span>
+              </div>
+              <p class="cmd-desc">Salva la posizione attuale di barre, finestre e chat in un profilo. <span class="cmd-ex mono">es. /ui layout save mio_layout</span></p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/ui layout save mio_layout" aria-label="Copia /ui layout save mio_layout">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="interfaccia" data-search="/ui layout load &lt;nome&gt; ricarica un profilo di interfaccia salvato in precedenza. /ui layout load mio_layout interfaccia plugin">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/ui layout load &lt;nome&gt;</code>
+                <span class="cmd-cat-tag">Interfaccia e Plugin</span>
+              </div>
+              <p class="cmd-desc">Ricarica un profilo di interfaccia salvato in precedenza. <span class="cmd-ex mono">es. /ui layout load mio_layout</span></p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/ui layout load mio_layout" aria-label="Copia /ui layout load mio_layout">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="interfaccia" data-search="/plugins manager apre la finestra di gestione dei plugin lua installati. interfaccia plugin">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/plugins manager</code>
+                <span class="cmd-cat-tag">Interfaccia e Plugin</span>
+              </div>
+              <p class="cmd-desc">Apre la finestra di gestione dei plugin Lua installati.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/plugins manager" aria-label="Copia /plugins manager">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="interfaccia" data-search="/plugins load &lt;nome&gt; carica e avvia subito un plugin lua specifico. interfaccia plugin">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/plugins load &lt;nome&gt;</code>
+                <span class="cmd-cat-tag">Interfaccia e Plugin</span>
+              </div>
+              <p class="cmd-desc">Carica e avvia subito un plugin Lua specifico.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/plugins load " aria-label="Copia /plugins load ">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="interfaccia" data-search="/plugins unload &lt;nome&gt; disattiva e scarica un plugin lua attualmente attivo. interfaccia plugin">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/plugins unload &lt;nome&gt;</code>
+                <span class="cmd-cat-tag">Interfaccia e Plugin</span>
+              </div>
+              <p class="cmd-desc">Disattiva e scarica un plugin Lua attualmente attivo.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/plugins unload " aria-label="Copia /plugins unload ">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="interfaccia" data-search="/plugins reload ricarica l'elenco e lo stato dei plugin. interfaccia plugin">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/plugins reload</code>
+                <span class="cmd-cat-tag">Interfaccia e Plugin</span>
+              </div>
+              <p class="cmd-desc">Ricarica l'elenco e lo stato dei plugin.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/plugins reload" aria-label="Copia /plugins reload">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="interfaccia" data-search="/resetui riporta finestre e barre dell'interfaccia alle posizioni predefinite. interfaccia plugin">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/resetui</code>
+                <span class="cmd-cat-tag">Interfaccia e Plugin</span>
+              </div>
+              <p class="cmd-desc">Riporta finestre e barre dell'interfaccia alle posizioni predefinite.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/resetui" aria-label="Copia /resetui">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="gruppi" data-search="/who apre o interroga la ricerca dei giocatori online sul server. gruppi confraternita gioco di ruolo">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/who</code>
+                <span class="cmd-cat-tag">Gruppi, Confraternita &amp; RP</span>
+              </div>
+              <p class="cmd-desc">Apre o interroga la ricerca dei giocatori online sul server.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/who" aria-label="Copia /who">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="gruppi" data-search="/lff &lt;messaggio&gt; scrive nel canale globale di ricerca gruppo looking for fellowship. gruppi confraternita">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/lff &lt;messaggio&gt;</code>
+                <span class="cmd-cat-tag">Gruppi, Confraternita &amp; RP</span>
+              </div>
+              <p class="cmd-desc">Scrive nel canale globale di ricerca gruppo (Looking For Fellowship).</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/lff " aria-label="Copia /lff ">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="gruppi" data-search="/f &lt;messaggio&gt; invia un messaggio alla tua compagnia fellowship. gruppi">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/f &lt;messaggio&gt;</code>
+                <span class="cmd-cat-tag">Gruppi, Confraternita &amp; RP</span>
+              </div>
+              <p class="cmd-desc">Invia un messaggio alla tua Compagnia (Fellowship).</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/f " aria-label="Copia /f ">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="gruppi" data-search="/ra &lt;messaggio&gt; invia un messaggio alla tua incursione raid. gruppi">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/ra &lt;messaggio&gt;</code>
+                <span class="cmd-cat-tag">Gruppi, Confraternita &amp; RP</span>
+              </div>
+              <p class="cmd-desc">Invia un messaggio alla tua Incursione (Raid).</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/ra " aria-label="Copia /ra ">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="gruppi" data-search="/k &lt;messaggio&gt; invia un messaggio nella chat della confraternita kinship. gruppi">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/k &lt;messaggio&gt;</code>
+                <span class="cmd-cat-tag">Gruppi, Confraternita &amp; RP</span>
+              </div>
+              <p class="cmd-desc">Invia un messaggio nella chat della Confraternita (Kinship).</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/k " aria-label="Copia /k ">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="gruppi" data-search="/kinship motd &lt;testo&gt; imposta il messaggio del giorno della confraternita per ufficiali capi. gruppi">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/kinship motd &lt;testo&gt;</code>
+                <span class="cmd-cat-tag">Gruppi, Confraternita &amp; RP</span>
+              </div>
+              <p class="cmd-desc">Imposta il messaggio del giorno della Confraternita (per ufficiali/capi).</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/kinship motd " aria-label="Copia /kinship motd ">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="gruppi" data-search="/invite &lt;nome&gt; invita il giocatore indicato nella tua compagnia. gruppi">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/invite &lt;nome&gt;</code>
+                <span class="cmd-cat-tag">Gruppi, Confraternita &amp; RP</span>
+              </div>
+              <p class="cmd-desc">Invita il giocatore indicato nella tua Compagnia.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/invite " aria-label="Copia /invite ">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="gruppi" data-search="/follow fa seguire automaticamente il bersaglio selezionato. gruppi">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/follow</code>
+                <span class="cmd-cat-tag">Gruppi, Confraternita &amp; RP</span>
+              </div>
+              <p class="cmd-desc">Fa seguire automaticamente il bersaglio selezionato.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/follow" aria-label="Copia /follow">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="gruppi" data-search="/inspect apre la schermata di ispezione equipaggiamento e statistiche del bersaglio. gruppi">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/inspect</code>
+                <span class="cmd-cat-tag">Gruppi, Confraternita &amp; RP</span>
+              </div>
+              <p class="cmd-desc">Apre la schermata di ispezione equipaggiamento e statistiche del bersaglio.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/inspect" aria-label="Copia /inspect">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="gruppi" data-search="/rp on | off attiva o disattiva lo stato gioco di ruolo sul nome del personaggio. gruppi">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/rp on | off</code>
+                <span class="cmd-cat-tag">Gruppi, Confraternita &amp; RP</span>
+              </div>
+              <p class="cmd-desc">Attiva o disattiva lo stato Gioco di Ruolo sul nome del personaggio.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/rp on" aria-label="Copia /rp on">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="utilita" data-search="/stuck teletrasporta il personaggio al punto sicuro più vicino se incastrato cooldown. utilità posizione">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/stuck</code>
+                <span class="cmd-cat-tag">Utilità, Posizione &amp; Emote</span>
+              </div>
+              <p class="cmd-desc">Teletrasporta il personaggio al punto sicuro più vicino se incastrato (cooldown).</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/stuck" aria-label="Copia /stuck">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="utilita" data-search="/loc stampa in chat le coordinate esatte della tua posizione attuale. utilità">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/loc</code>
+                <span class="cmd-cat-tag">Utilità, Posizione &amp; Emote</span>
+              </div>
+              <p class="cmd-desc">Stampa in chat le coordinate esatte della tua posizione attuale.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/loc" aria-label="Copia /loc">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="utilita" data-search="/played mostra il tempo di gioco totale accumulato dal personaggio. utilità">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/played</code>
+                <span class="cmd-cat-tag">Utilità, Posizione &amp; Emote</span>
+              </div>
+              <p class="cmd-desc">Mostra il tempo di gioco totale accumulato dal personaggio.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/played" aria-label="Copia /played">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="utilita" data-search="/reclaim ripristina oggetti bonus o edizioni speciali di account collegati al personaggio. utilità">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/reclaim</code>
+                <span class="cmd-cat-tag">Utilità, Posizione &amp; Emote</span>
+              </div>
+              <p class="cmd-desc">Ripristina oggetti bonus o edizioni speciali di account collegati al personaggio.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/reclaim" aria-label="Copia /reclaim">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="utilita" data-search="/pet release | stay | attack comanda il famiglio compagno evocato congeda resta fermo attacca. utilità">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/pet release | stay | attack</code>
+                <span class="cmd-cat-tag">Utilità, Posizione &amp; Emote</span>
+              </div>
+              <p class="cmd-desc">Comanda il famiglio/compagno evocato (es. congeda, resta fermo, attacca).</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/pet release" aria-label="Copia /pet release">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="utilita" data-search="/afk [messaggio] imposta o toglie lo stato assente afk con eventuale risposta automatica. utilità">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/afk [messaggio]</code>
+                <span class="cmd-cat-tag">Utilità, Posizione &amp; Emote</span>
+              </div>
+              <p class="cmd-desc">Imposta o toglie lo stato Assente (AFK) con eventuale risposta automatica.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/afk " aria-label="Copia /afk ">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="utilita" data-search="/filter list mostra i filtri attivi su bottino o missioni. utilità">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/filter list</code>
+                <span class="cmd-cat-tag">Utilità, Posizione &amp; Emote</span>
+              </div>
+              <p class="cmd-desc">Mostra i filtri attivi su bottino o missioni.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/filter list" aria-label="Copia /filter list">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="utilita" data-search="/alias list mostra le scorciatoie chat personalizzate configurate. utilità">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/alias list</code>
+                <span class="cmd-cat-tag">Utilità, Posizione &amp; Emote</span>
+              </div>
+              <p class="cmd-desc">Mostra le scorciatoie chat personalizzate configurate.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/alias list" aria-label="Copia /alias list">Copia</button>
+          </article>
+
+          <article class="cmd-row" data-cat="utilita" data-search="/bug apre la segnalazione bug verso standing stone games. utilità">
+            <div class="cmd-main">
+              <div class="cmd-head-line">
+                <code class="cmd-code">/bug</code>
+                <span class="cmd-cat-tag">Utilità, Posizione &amp; Emote</span>
+              </div>
+              <p class="cmd-desc">Apre la segnalazione bug verso Standing Stone Games.</p>
+            </div>
+            <button class="btn-copy js-copy-cmd" type="button" data-copy="/bug" aria-label="Copia /bug">Copia</button>
+          </article>
+        </div>
+
+        <p id="cmd-empty" class="cmd-empty" hidden>Nessun comando trovato per questa ricerca. Prova con parole chiave come <span class="mono">layout</span>, <span class="mono">plugin</span> o <span class="mono">stuck</span>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="safety-duo">
+          <div class="safety-box">
+            <h3>Perché gli emote restano in inglese (<span class="mono">/bow</span>, <span class="mono">/dance</span>…)</h3>
+            <p>
+              In LOTRO ogni comando <span class="mono">/emote</span> (sono 268 in totale) attiva animazioni, musica, titoli e quest giornaliere o festivali. Proteggendoli tutti in inglese al 100%, ogni evento stagionale (Yule, Festa d'Estate, Giorno di Durin) si completa al primo tentativo senza dover indovinare traduzioni arbitrarie.
+            </p>
+          </div>
+          <div class="safety-box safety-box-ok">
+            <h3>Plugin Lua e Macro sempre pronti</h3>
+            <p>
+              Strumenti comunitari come BuffBars, Travel Window II, TitanBar o PrimePlugin continuano a funzionare senza alcuna modifica. Le descrizioni visualizzate in chat dal client di gioco restano invece regolarmente tradotte in italiano.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">LOTRO Italia · Progetto fan-made gratuito e non affiliato a Standing Stone Games / Middle-earth Enterprises.</p>
+      <div class="footer-links">
+        <a href="../guida-installazione/">Guida &amp; FAQ</a>
+        <a href="../canone-e-moduli/">Canone &amp; Moduli</a>
+        <a href="../glossario-lotro/">Glossario V3.2</a>
+        <a href="./">Comandi /</a>
+        <a href="../privacy-e-termini/">Note Legali &amp; Privacy</a>
+        <a href="https://github.com/dylantorresin/vesper-lotro-patcher/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/dylantorresin/vesper-lotro-patcher/blob/main/CHANGELOG-TRADUZIONE.md" target="_blank" rel="noopener noreferrer">Changelog Traduzione</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

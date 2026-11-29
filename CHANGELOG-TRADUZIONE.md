@@ -9,7 +9,11 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
-### `U50.2 — Revisione r9` *(28 novembre 2026 — versione attuale)*
+### `U50.2 — Revisione r10` *(29 novembre 2026 — versione attuale, richiede Patcher v1.7.0)*
+- **Grammatica italiana dinamica per genere e articoli (Livello 2 + Livello 3)**: introdotto l'accordo automatico con il genere **Maschile / Femminile** del personaggio scelto in gioco su stati di combattimento (*Stordito/Stordita*, *Intontito/Intontita*, *Impaurito/Impaurita*, *Sei stato sconfitto/stata sconfitta*, *morto/morta*, *disarcionato/disarcionata*), imprese e reputazione (*Sterminatore/Sterminatrice*, *Amico/Amica*, *Nemico/Nemica*, *Esploratore/Esploratrice*), messaggi della pietra miliare, casa e compagnia e su tutti i **112 gradi delle professioni di artigianato** (*Esperto/Esperta*, *Gran Maestro/Gran Maestra*). Attivati inoltre gli **articoli e aggettivi dinamici** su notifiche di zaino/equipaggiamento/negozio, tooltip difensivi (*un Blocco completo* vs *una Parata completa* / *una Schivata completa*) e `336` oggetti comuni e armi/armature.
+- **Rifiniture di genere e prosa (`236` correzioni) + Glossario V3.2**: ampliato il glossario canonico **Alliata/Principe** (`615` voci condivise consultabili anche online su `lotroitalia.it/glossario-lotro/`), migliorata la concordanza naturale in dialoghi e descrizioni e aggiornati **10 testi dell'interfaccia** dall'Hub Traduttori (*Bonus*, *Punti LOTRO Ottenuti*, *Avanzamento di Missione*, *Gioco dei Mostri*, *Interrotto!*, *Angoscia*, *Q.tà*, *Ott più Monete Mithril*, *Ott. Punti &*, *MostraTracciatore*).
+
+### `U50.2 — Revisione r9` *(28 novembre 2026)*
 - **Allineamento completo al canone storico Alliata/Principe (`2.285` testi bonificati, Glossario V3.1)**: corretti nomi di personaggi, luoghi e titoli in tutto il gioco (tra cui *Omorzo Cactaceo*, *Baccador*, *Ombromanto*, *Vermilinguo*, *Acquaneve*, *Chiane Ditteri*, *Colline Vento*, *Conte*, *La Pertica d'Oro*, *Bosco Cet*, *Chianarana*, *Crifosso*, *Tucboro*, *Quadrivio*, *Via Saccoforino*, *Il Pantano*, *Sinuosalice*, *Riorombante*, *Fontegrigio*, *Argentaroggia*, *Mirolago*, *Clivovalle*, *Conca del Fosso*, *Breccia di Rohan*, *Lago Lungo*, *Landa Inaridita*, *Fattore Maggot*, *Brandibuck*, *Serracinta*, *Nonno Gamgee*, *Ninfale*, *Duroste*, *Foglia di Pianlungo* / *Pianlungo*, *Ciuffofoglio*, *Scorzapelle*, *Mandimartello*, *Bestia Alata*, *Staddle*) preservando intatti i `Thane` di Rohan e le erbe botaniche (*farfaraccio*), con nuove guardie anti-regressione permanenti.
 - **18 miglioramenti all'interfaccia** dall'Hub Traduttori: rifinite voci di mappa e tracciatore missioni (*Clic Destro sulla Mappa per Ridurre lo Zoom*, *Mostra Missioni sulla Mappa*, *Opz. Tracciatore Missioni:*, *Obiettivo Miss.*, *Missioni Disponibili*), pannello sociale e istanze (*Online*, *Salva Incursione*, *Cronologia*, *Scegli un'istanza da avviare*) e artigianato/inventario/passatempi (*Prob. di Critico:*, *Il Succ. Critico Genera:*, *Più Slot*, *Già Appreso*, *Mostra Solo Equipaggiati*, *Ott. Punti e*).
 
@@ -56,7 +60,7 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ---
 
-## In lavorazione per il prossimo aggiornamento (`U50.2 r10`)
+## In lavorazione per il prossimo aggiornamento (`U50.2 r11`)
 
 Raccolta continua delle segnalazioni in-game per il prossimo aggiornamento cumulativo dei testi.
 

@@ -2,10 +2,10 @@
 
 Installa e aggiorna la traduzione italiana non ufficiale di **The Lord of the Rings Online (LOTRO)** in 1 clic (**canone Alliata/Principe**).
 
-> 🌐 **Sito ufficiale & Download rapido**: **[lotroitalia.it](https://lotroitalia.it/)**  
+> 🌐 **Sito ufficiale, Glossario V3.2 & Guide**: **[lotroitalia.it](https://lotroitalia.it/)** ([Guida Steam/SSG](https://lotroitalia.it/guida-installazione/) · [Canone & Moduli](https://lotroitalia.it/canone-e-moduli/) · [Glossario V3.2](https://lotroitalia.it/glossario-lotro/) · [Comandi /](https://lotroitalia.it/comandi-chat/) · [Note Legali & Privacy](https://lotroitalia.it/privacy-e-termini/))  
 > 💛 **Un ringraziamento speciale a Freemont!** Ha condiviso con il progetto oltre **380.000 traduzioni**: gran parte del testo italiano che leggi in gioco è merito anche suo.
 
-> 📜 **[Changelog Traduzione (`CHANGELOG-TRADUZIONE.md`)](CHANGELOG-TRADUZIONE.md)** · 🛠️ **[Changelog Patcher (`CHANGELOG-PATCHER.md`)](CHANGELOG-PATCHER.md)** — revisioni dei testi in gioco (`U50.2 r1` → `r9`), segnalazioni aperte e novità dell'app Windows (`v1.7.0`).
+> 📜 **[Changelog Traduzione (`CHANGELOG-TRADUZIONE.md`)](CHANGELOG-TRADUZIONE.md)** · 🛠️ **[Changelog Patcher (`CHANGELOG-PATCHER.md`)](CHANGELOG-PATCHER.md)** — revisioni dei testi in gioco (`U50.2 r1` → `r10`), segnalazioni aperte e novità dell'app Windows (`v1.7.0`).
 
 ---
 

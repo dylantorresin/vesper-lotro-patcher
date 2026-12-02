@@ -12,12 +12,12 @@ La traduzione copre **missioni, dialoghi, interfaccia, abilità e oggetti**, olt
 
 ## Installazione in 1 clic con Vesper LotRO Patcher
 
-**Vesper LotRO Patcher** è il programma gratuito di **LotRO Italia** che installa, aggiorna e ripristina la traduzione sul tuo PC senza dover toccare file a mano:
+**Vesper** è il programma gratuito di **LotRO Italia** che installa, aggiorna e ripristina la traduzione sul tuo PC senza dover toccare file a mano. Puoi scegliere liberamente il canale che preferisci:
 
-1. Scarica l'installer dalla pagina **[Releases](https://github.com/dylantorresin/vesper-lotro-patcher/releases)** (`Vesper.LotRO.Patcher_..._x64-setup.exe`).
-2. Avvia l'installer su Windows *(se compare l'avviso blu Windows SmartScreen, clicca **Ulteriori informazioni → Esegui comunque**)*.
-3. **Chiudi completamente LOTRO e il launcher ufficiale**.
-4. Apri **Vesper LotRO Patcher** (trova LOTRO in automatico; usa **Cambia...** solo se il gioco è in una cartella personalizzata), scegli i contenuti che desideri (**Testi di gioco**, **Schermate di caricamento**, **Mappe in italiano** e l'opzionale **Video in italiano**) e clicca **Installa Traduzione Italiana**. Quando ha finito, avvia LOTRO!
+1. **Da Microsoft Store (`Vesper Launcher`, consigliato — nessun avviso SmartScreen)**: scaricalo direttamente dalla scheda ufficiale **[Microsoft Store](https://apps.microsoft.com/detail/9PFPC326XMBF)**.
+   - *Oppure* **Installer diretto `.exe` (`Vesper LotRO Patcher`)**: scaricalo dalla pagina **[Releases](https://github.com/dylantorresin/vesper-lotro-patcher/releases)** (`Vesper.LotRO.Patcher_..._x64-setup.exe`) e avvialo *(se compare l'avviso blu Windows SmartScreen, clicca **Ulteriori informazioni → Esegui comunque**)*.
+2. **Chiudi completamente LOTRO e il launcher ufficiale**.
+3. Apri **Vesper** (trova LOTRO in automatico; usa **Cambia...** solo se il gioco è in una cartella personalizzata), scegli i contenuti che desideri (**Testi di gioco**, **Schermate di caricamento**, **Mappe in italiano** e l'opzionale **Video in italiano**) e clicca **Installa Traduzione Italiana**. Quando ha finito, avvia LOTRO!
 
 ---
 

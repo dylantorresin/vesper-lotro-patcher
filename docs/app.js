@@ -386,7 +386,7 @@
           var tag = typeof rel.tag_name === "string" ? rel.tag_name.trim() : "";
           var badge = document.getElementById("live-version-badge");
           if (tag && badge && /^v\d+\.\d+\.\d+$/.test(tag)) {
-            badge.textContent = "Patcher " + tag + " · Testi U50.2 r10 · Windows x64";
+            badge.textContent = "Patcher " + tag + " · Testi U50.3 r1 · Windows x64";
           }
         })
         .catch(function () {});

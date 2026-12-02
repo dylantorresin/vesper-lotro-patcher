@@ -9,7 +9,14 @@ Storico delle versioni dell'applicazione desktop **Vesper LotRO Patcher**, dalla
 
 ## Versioni rilasciate
 
-### `v1.7.0` *(29 novembre 2026 — versione attuale)*
+### `v1.7.1` *(2 dicembre 2026 — versione attuale)*
+- **Logo canonico Vesper (`Vesper Projects™`) & Microsoft Store**: aggiornata l'icona di **Vesper** in tutta l'app e nel pacchetto Microsoft Store (**`Vesper Launcher`**, approvato e disponibile su Store), aggiunto nel footer il pulsante diretto **Sito lotroitalia.it** su entrambi i canali e completata la protezione lato backend sulla build Store.
+- **Area Traduttori (`Vesper Translate Hub`)**:
+  - Risolto il problema grafico nel pannello **Dove appare (N)** per cui le liste molto lunghe (`100`–`1.848` punti) schiacciavano le righe invece di scorrere regolarmente.
+  - Aggiunto il flag **Corrispondenza esatta (Aa)** nella barra di ricerca per trovare solo frasi identiche (rispettando maiuscole/minuscole) e il pulsante **Scarica JSON** per esportare le frasi filtrate (es. *Da tradurre*) in ordine di contesto con riferimento inglese e francese.
+  - Aggiunto un avviso di conferma prima dell'invio quando una bozza **Solo questo punto** interessa una frase ripetuta più volte nel gioco, con possibilità di applicarla subito a **tutti i punti** con un clic.
+
+### `v1.7.0` *(29 novembre 2026)*
 - **Riconciliazione rapida dopo gli aggiornamenti di LOTRO**: quando Standing Stone Games pubblica un hotfix o una patch parziale, il patcher individua i soli file toccati (`SubFileWipeDetector`) e riallinea in pochi secondi sia il backup inglese sia la traduzione italiana senza riscrivere l'intero archivio.
 - **Rilevamento automatico potenziato + blocco doppia finestra**: individua automaticamente installazioni LOTRO da Registry Windows e librerie Steam su qualsiasi disco (`libraryfolders.vdf`), impedendo inoltre di avviare due copie parallele del patcher sullo stesso archivio.
 - **Protezione strutturale e rollback esatto**: l'Update Guard esteso alla struttura degli argomenti (`SourceDigest`) protegge il client da discrepanze dopo le patch ufficiali e garantisce un ripristino bit-a-bit ancora più solido.

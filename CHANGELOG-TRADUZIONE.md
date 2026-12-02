@@ -1,4 +1,4 @@
-# Changelog Traduzione Italiana LOTRO (`U50.2`)
+# Changelog Traduzione Italiana LOTRO (`U50.3` / `U50.2`)
 
 Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prima, più lo stato delle segnalazioni raccolte per i prossimi aggiornamenti.
 
@@ -9,7 +9,11 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
-### `U50.2 — Revisione r10` *(29 novembre 2026 — versione attuale, richiede Patcher v1.7.0)*
+### `U50.3 — Revisione r1` *(2 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+- **Allineamento alla nuova patch ufficiale LOTRO `U50.3`**: sincronizzate tutte le `823.639` righe del gioco (`717.172` già tradotte e verificate, con le `222` nuove/modificate in lavorazione sull'Hub Traduttori).
+- **Hub Traduttori & Moduli grafici aggiornati**: incluse tutte le ultime bozze approvate dai traduttori (incluso il ripristino globale di *Interrotto!*), schermate di caricamento **v3** (`11/11`) e pacchetti mappe/video aggiornati.
+
+### `U50.2 — Revisione r10` *(29 novembre 2026)*
 - **Grammatica italiana dinamica per genere e articoli (Livello 2 + Livello 3)**: introdotto l'accordo automatico con il genere **Maschile / Femminile** del personaggio scelto in gioco su stati di combattimento (*Stordito/Stordita*, *Intontito/Intontita*, *Impaurito/Impaurita*, *Sei stato sconfitto/stata sconfitta*, *morto/morta*, *disarcionato/disarcionata*), imprese e reputazione (*Sterminatore/Sterminatrice*, *Amico/Amica*, *Nemico/Nemica*, *Esploratore/Esploratrice*), messaggi della pietra miliare, casa e compagnia e su tutti i **112 gradi delle professioni di artigianato** (*Esperto/Esperta*, *Gran Maestro/Gran Maestra*). Attivati inoltre gli **articoli e aggettivi dinamici** su notifiche di zaino/equipaggiamento/negozio, tooltip difensivi (*un Blocco completo* vs *una Parata completa* / *una Schivata completa*) e `336` oggetti comuni e armi/armature.
 - **Rifiniture di genere e prosa (`236` correzioni) + Glossario V3.2**: ampliato il glossario canonico **Alliata/Principe** (`615` voci condivise consultabili anche online su `lotroitalia.it/glossario-lotro/`), migliorata la concordanza naturale in dialoghi e descrizioni e aggiornati **10 testi dell'interfaccia** dall'Hub Traduttori (*Bonus*, *Punti LOTRO Ottenuti*, *Avanzamento di Missione*, *Gioco dei Mostri*, *Interrotto!*, *Angoscia*, *Q.tà*, *Ott più Monete Mithril*, *Ott. Punti &*, *MostraTracciatore*).
 

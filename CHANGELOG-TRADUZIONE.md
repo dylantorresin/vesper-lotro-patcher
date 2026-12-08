@@ -9,7 +9,12 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
-### `U50.3 — Revisione r3` *(8 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+### `U50.3 — Revisione r4` *(8 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+- **Bonifica globale su tutte le `520.683` chiavi tradotte (`194` correzioni validate, `717.448` / `823.639` righe al `100%`)**:
+  - **Allineamento completo Glossario V3.2 & Alliata/Principe**: uniformati *Clava* / *Mazza*, *Poderi Meridionali* (`Sutcrofts`), *Cepponero* (`Blackroot`), *Terre del Re* (`Kingstead`), *Mastro Fabbro*, *Erbapipa*, *Beornide / Beornidi*, *Case di Guarigione*, *Agrifogliere* (`Hollin`), *Danno Critico* (`Critical Magnitude`), *Custode del Forziere*, *Tuk* (`Took`) e *Porto Suonacorno* (`Hornblower`).
+  - **Pulizia opzioni, grammatica & coerenza**: corretti `13` residui francesi `PNJ` → `PNG` nelle impostazioni, sistemate concordanze (*Conca della Zolla*, articoli/preposizioni con *s* impura e *z*), uniformato ovunque *Percorso Ricompense* (`16` righe) e rifinito il titolo *Aiutante dell'Artigiano*.
+
+### `U50.3 — Revisione r3` *(8 dicembre 2026)*
 - **Revisione mirata su `3.809` stringhe AI precedenti con `377` miglioramenti validati** (`717.448` / `823.639` righe verificate al `100%`):
   - **Allineamento completo Glossario V3.2 & Sistemi**: uniformati *Incarico* (`Mission:`), *Precisione* (`Finesse`), *Beornide / Beornidi* (`Beorning`), *Poderi Meridionali* (`Sutcrofts`), *Tuk* (`Took`), *Lande di Etten* (`Ettenmoors`), *Danno Critico* (`Critical Magnitude`), *Clava* / *Mazza*, *Spedizione Profonda* e *Intarsio*.
   - **Titoli M/F, Suggerimenti, Emote & Prosa**: introdotto l'accordo dinamico Maschile/Femminile su altri `11` titoli giocatore (*Lanciere/Lanciera*, *Araldo/Aralda*, *Vincitore/Vincitrice*, *Primo/Prima Sfidante*, ecc.), corretti calchi inglesi in `11` suggerimenti/UI, `5` emote e `102` dialoghi/testi lunghi (coerenza *tu/voi*, articoli, concordanza e nomi regionali).

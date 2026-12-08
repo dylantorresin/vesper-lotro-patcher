@@ -63,7 +63,7 @@
           {
             "@type": "HowToStep",
             "name": "Conferma avvio su Windows SmartScreen",
-            "text": "Se compare l'avviso blu Windows SmartScreen, clicca Ulteriori informazioni e poi Esegui comunque."
+            "text": "Se compare l'avviso blu Windows SmartScreen, clicca Ulteriori informazioni e poi Esegui comunque. Con il launcher ufficiale SSG (in Program Files), avvia Vesper come Amministratore."
           },
           {
             "@type": "HowToStep",
@@ -110,6 +110,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Sì, è normale per i nuovi eseguibili fan-made privi di certificato commerciale a pagamento. Clicca Ulteriori informazioni e poi Esegui comunque. Su ogni release trovi il file SHA256SUMS-installers.txt per verificare l'impronta crittografica esatta dell'installer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Compare \"Accesso negato (os error 5)\" con il launcher ufficiale: come risolvo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chiudi Vesper e riaprilo con tasto destro → Esegui come amministratore (vale anche per Vesper Launcher dal menu Start). Se persiste, controlla che client_local_English.dat non sia in Sola lettura e che l'antivirus non blocchi la cartella di LOTRO."
             }
           },
           {
@@ -229,7 +237,7 @@
           <li class="timeline-step">
             <span class="step-medallion" aria-hidden="true">02</span>
             <h3>Avvia su Windows</h3>
-            <p>Se compare l'avviso blu Windows SmartScreen, clicca <strong>Ulteriori informazioni → Esegui comunque</strong>.</p>
+            <p>Se compare l'avviso blu Windows SmartScreen, clicca <strong>Ulteriori informazioni → Esegui comunque</strong>. Con il launcher ufficiale SSG (in <span class="mono">Program Files</span>), avvia Vesper come Amministratore.</p>
           </li>
 
           <li class="timeline-step">
@@ -296,6 +304,13 @@
             <summary>Windows mostra l'avviso blu SmartScreen durante l'installazione: è normale?</summary>
             <div class="faq-answer">
               <p>Sì, è normale per i nuovi eseguibili fan-made privi di certificato commerciale a pagamento. Clicca <strong>Ulteriori informazioni → Esegui comunque</strong>. Su ogni release trovi il file <span class="mono">SHA256SUMS-installers.txt</span> per verificare l'integrità dei pacchetti.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Compare «Accesso negato (os error 5)» con il launcher ufficiale: come risolvo?</summary>
+            <div class="faq-answer">
+              <p>Chiudi Vesper e riaprilo con <strong>tasto destro → Esegui come amministratore</strong> (vale anche per <strong>Vesper Launcher</strong> dal menu Start). Se persiste, controlla che <span class="mono">client_local_English.dat</span> non sia in <em>Sola lettura</em> e che l'antivirus non blocchi la cartella di LOTRO.</p>
             </div>
           </details>
 

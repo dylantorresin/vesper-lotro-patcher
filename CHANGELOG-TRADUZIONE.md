@@ -9,7 +9,12 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
-### `U50.3 — Revisione r1` *(2 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+### `U50.3 — Revisione r2` *(8 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+- **Completate tutte le `222` nuove stringhe della patch ufficiale `U50.3` (`717.448` / `823.639` righe verificate, `0` chiavi in sospeso)**: tradotti tutti i testi inediti di missione (*Yazluk-garga*, *Khabórda*, *Kûs Chela*), i pacchetti estetici *Splendore Cortese*, le ricompense Giocatore Mostro Stagione 9 e i nuovi titoli, proteggendo intatti in inglese i nuovi comandi emote (`/courtlybow`, `/courtlycurtsy`, `/milestone_courtly`).
+- **Allineamento integrale al canone storico Alliata / Principe (`5.784` testi bonificati, Glossario `V3.2` ampliato a `662` voci)**: uniformati in tutto il gioco nomi e toponimi classici (tra cui *Valle Cepponero* / *Cepponero*, *Bianca Compagnia*, *Bianca Mano*, *Bill Felci*, *Palazzo Mathom*, *pan di via*, *Sua Eccellenza*, *Saruman Multicolore*, *Scala Sinuosa*, *Sentinelle Silenti*, *Gwaihir Re dei Venti*, *Cerca dell'Anello*, *Martello dell'Oltretomba*, *Anni Neri*, *Grigiomanto*, *Ovesturia*, *Voragine del Fuoco*, *Roccarebbio*, *Torre del Maleficio*, *Camera dei Documenti*, *Berto, Maso e Guglielmo*, *veggente*, *Terreverdi*, *Tronfipiede*, *Limterso*, *Arceto*, *Conca*, *Cresta e Bargiglio*, *Diga di Helm*, *Esercito dell'Ovest*, *Brughiera Arida*, *L'Edera*, *Lungoflutto*, *prezzo del sangue*, *Bardini*, *Bosco di Foglieverdi*, *Agrifogliere*, *Faggiosso*, *Pianilungone*, *Inondagrigia*, *Elminpietra*, *Albero Avvizzito* e *Pietraforata*), mantenendo *Thane* ed erbe botaniche (*farfaraccio*).
+- **Correzioni mirate & comandi `(/emote)` negli obiettivi di missione (`615` frasi)**: rimossi 5 testi francesi residui sui gioielli epici di Helm e 24 residui spagnoli (`Acebeda` → *Agrifogliere*), assegnato il titolo **Regina** ai re nani donne (*Regina Drógar*, *Regina Jegín*) e **Paladino/Paladina** a Carn Dûm, e aggiunto il comando inglese `(/emote)` accanto alle istruzioni colorate delle missioni.
+
+### `U50.3 — Revisione r1` *(2 dicembre 2026)*
 - **Allineamento alla nuova patch ufficiale LOTRO `U50.3`**: sincronizzate tutte le `823.639` righe del gioco (`717.172` già tradotte e verificate, con le `222` nuove/modificate in lavorazione sull'Hub Traduttori).
 - **Hub Traduttori & Moduli grafici aggiornati**: incluse tutte le ultime bozze approvate dai traduttori (incluso il ripristino globale di *Interrotto!*), schermate di caricamento **v3** (`11/11`) e pacchetti mappe/video aggiornati.
 

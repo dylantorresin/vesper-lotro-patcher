@@ -9,7 +9,11 @@ Storico delle versioni dell'applicazione desktop **Vesper LotRO Patcher**, dalla
 
 ## Versioni rilasciate
 
-### `v1.7.1` *(2 dicembre 2026 — versione attuale)*
+### `v1.7.2` *(8 dicembre 2026 — versione attuale)*
+- **Controllo permessi Windows & riavvio come Amministratore**: prima di installare, **Vesper** rileva se la cartella di LOTRO è protetta (es. `Program Files` con il launcher ufficiale), mostra indicazioni chiare al posto di `Accesso negato (os error 5)` e offre il pulsante **Riavvia come Amministratore** in 1 clic nella versione diretta `.exe` (su **Vesper Launcher** da Microsoft Store guida al tasto destro dal menu Start).
+- **Sblocco automatico `Sola lettura` e retry antivirus**: rimuove automaticamente l'eventuale flag *Sola lettura* su `client_local_English.dat` prima di applicare o ripristinare i testi ed effettua brevi tentativi automatici durante il salvataggio finale se Windows Defender o l'antivirus sta scansionando il file temporaneo.
+
+### `v1.7.1` *(2 dicembre 2026)*
 - **Logo canonico Vesper (`Vesper Projects™`) & Microsoft Store**: aggiornata l'icona di **Vesper** in tutta l'app e nel pacchetto Microsoft Store (**`Vesper Launcher`**, approvato e disponibile su Store), aggiunto nel footer il pulsante diretto **Sito lotroitalia.it** su entrambi i canali e completata la protezione lato backend sulla build Store.
 - **Area Traduttori (`Vesper Translate Hub`)**:
   - Risolto il problema grafico nel pannello **Dove appare (N)** per cui le liste molto lunghe (`100`–`1.848` punti) schiacciavano le righe invece di scorrere regolarmente.

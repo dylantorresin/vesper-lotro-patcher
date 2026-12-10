@@ -1,4 +1,4 @@
-# Changelog Traduzione Italiana LOTRO (`U50.3` / `U50.2`)
+# Changelog Traduzione Italiana LOTRO (`U50.4` / `U50.3` / `U50.2`)
 
 Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prima, più lo stato delle segnalazioni raccolte per i prossimi aggiornamenti.
 
@@ -9,7 +9,12 @@ Tutte le novità e le revisioni dei testi in gioco, dalla più recente alla prim
 
 ## Revisioni rilasciate
 
-### `U50.3 — Revisione r4` *(8 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+### `U50.4 — Revisione r1` *(10 dicembre 2026 — versione attuale, richiede Patcher v1.7.0+)*
+- **Allineamento completo alla nuova patch ufficiale LOTRO `U50.4` (`717.943` / `824.166` righe al `100%`, `0` chiavi in sospeso)**:
+  - **Festival di Yule 2026 a Dimora d'Inverno & Istanze**: tradotti manualmente tutti i `392` nuovi testi di gioco tra cui la nuova catena narrativa di missione (*La Festa di Yule degli Hobbit di Buon Gusto* con gli inviti nella Contea, *Ecco il Tuo Invito*, *Alla Ricerca delle Migliori Pietanze*, *In Atmosfera di Festa*, *Addobbare la Sala*, *Alimentare il Fuoco*, *Gli Ingredienti di un Disastro*, *Sulla Bocca di Tutti* e il nuovo titolo giocatore *Organizzatore/Organizzatrice di Feste*) e le descrizioni delle istanze *Ancothrond, il Forte delle Zanne* e *Ost Morthil, la Spina Nera*.
+  - **Ricompense Yule 2026 & Lande di Etten**: tradotti i set cosmetici *Prugna Candita*, gli arredi *Prugna d'Inverno*, i nuovi compagni animali e cavalcature (*Corgi di Biblioteca*, *Cane da Tasso Pomellato*, *Volpe Invernale*, *Renna Prugna Candita*, *Renna in Miniatura*/*Danzatore*), i nuovi scrigni *Yule Passati 2019-2024* e i pacchetti *Dono Invernale*, oltre ai nuovi avvisi delle reliquie *Volto di Sauron*, *Volto di Gil-galad*, *Dono della Carroccia* e *Frammento della Corona di Mordirith* nelle Lande di Etten e negli Scavi di Frór.
+
+### `U50.3 — Revisione r4` *(8 dicembre 2026)*
 - **Bonifica globale su tutte le `520.683` chiavi tradotte (`194` correzioni validate, `717.448` / `823.639` righe al `100%`)**:
   - **Allineamento completo Glossario V3.2 & Alliata/Principe**: uniformati *Clava* / *Mazza*, *Poderi Meridionali* (`Sutcrofts`), *Cepponero* (`Blackroot`), *Terre del Re* (`Kingstead`), *Mastro Fabbro*, *Erbapipa*, *Beornide / Beornidi*, *Case di Guarigione*, *Agrifogliere* (`Hollin`), *Danno Critico* (`Critical Magnitude`), *Custode del Forziere*, *Tuk* (`Took`) e *Porto Suonacorno* (`Hornblower`).
   - **Pulizia opzioni, grammatica & coerenza**: corretti `13` residui francesi `PNJ` → `PNG` nelle impostazioni, sistemate concordanze (*Conca della Zolla*, articoli/preposizioni con *s* impura e *z*), uniformato ovunque *Percorso Ricompense* (`16` righe) e rifinito il titolo *Aiutante dell'Artigiano*.

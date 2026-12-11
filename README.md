@@ -4,7 +4,7 @@
 
 La traduzione copre **missioni, dialoghi, interfaccia, abilità e oggetti**, oltre a **schermate di caricamento**, **mappe regionali** e **filmati localizzati**. Per installarla e tenerla aggiornata su Windows in 1 clic — sia su **Steam** sia sul **launcher ufficiale** — usiamo il nostro strumento gratuito **Vesper LotRO Patcher**, ospitato in questo repository di rilascio.
 
-> 🌐 **Sito ufficiale LotRO Italia**: **[lotroitalia.it](https://lotroitalia.it/)** — [Guida all'installazione](https://lotroitalia.it/guida-installazione/) · [Canone & Moduli](https://lotroitalia.it/canone-e-moduli/) · [Glossario EN ↔ IT](https://lotroitalia.it/glossario-lotro/) · [Comandi Chat `/`](https://lotroitalia.it/comandi-chat/) · [Trasparenza & Privacy](https://lotroitalia.it/trasparenza-e-privacy/)
+> 🌐 **Sito ufficiale LotRO Italia**: **[lotroitalia.it](https://lotroitalia.it/)** — [Guida all'installazione](https://lotroitalia.it/guida-installazione/) · [Canone & Moduli](https://lotroitalia.it/canone-e-moduli/) · [Glossario EN ↔ IT](https://lotroitalia.it/glossario-lotro/) · [Comandi Chat `/`](https://lotroitalia.it/comandi-chat/) · [La Storia](https://lotroitalia.it/la-storia/) · [Trasparenza & Privacy](https://lotroitalia.it/trasparenza-e-privacy/)
 >
 > 💛 **Un ringraziamento speciale a Freemont!** Ha condiviso con il progetto oltre **380.000 traduzioni**: gran parte del testo italiano che leggi in gioco è merito anche suo.
 

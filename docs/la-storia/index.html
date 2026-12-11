@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Storia di LotRO Italia | Dal .dat al Microsoft Store</title>
+  <meta name="description" content="La storia di LotRO Italia: dal primo archivio .dat al motore nativo Rust, il canone Alliata/Principe, la community Discord e Vesper su Microsoft Store." />
+  <link rel="canonical" href="https://lotroitalia.it/la-storia/" />
+  <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="../assets/lotro-italia-logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="../assets/showcase-chronicle.webp" type="image/webp" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:site_name" content="LotRO Italia" />
+  <meta property="og:title" content="La Storia di LotRO Italia | Dal primo file .dat al Microsoft Store" />
+  <meta property="og:description" content="Sei mesi di passione, ingegneria e community: tutte le tappe chiave che hanno portato The Lord of the Rings Online in italiano fino al Microsoft Store." />
+  <meta property="og:url" content="https://lotroitalia.it/la-storia/" />
+  <meta property="og:image" content="https://lotroitalia.it/assets/og-banner.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="La Storia di LotRO Italia | Dal primo file .dat al Microsoft Store" />
+  <meta name="twitter:description" content="Dal primo prototipo sui file .dat a Vesper Launcher su Microsoft Store: la cronaca animata di LotRO Italia." />
+  <meta name="twitter:image" content="https://lotroitalia.it/assets/og-banner.jpg" />
+
+  <link rel="stylesheet" href="../styles.css" />
+  <script defer src="../app.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://lotroitalia.it/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "La Storia",
+            "item": "https://lotroitalia.it/la-storia/"
+          }
+        ]
+      },
+      {
+        "@type": "Article",
+        "mainEntityOfPage": "https://lotroitalia.it/la-storia/",
+        "headline": "La Storia di LotRO Italia — Dal primo file .dat al Microsoft Store",
+        "description": "Cronaca delle tappe principali del progetto LotRO Italia e di Vesper LotRO Patcher da giugno a dicembre 2026.",
+        "datePublished": "2026-12-02",
+        "dateModified": "2026-12-11",
+        "inLanguage": "it",
+        "image": "https://lotroitalia.it/assets/og-banner.jpg",
+        "author": {
+          "@type": "Organization",
+          "name": "LotRO Italia",
+          "url": "https://lotroitalia.it/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "LotRO Italia",
+          "url": "https://lotroitalia.it/",
+          "logo": "https://lotroitalia.it/assets/lotro-italia-logo.png"
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Vai al contenuto principale</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../">
+        <img class="brand-logo" src="../assets/lotro-italia-logo.png" alt="Logo LOTRO Italia" width="44" height="44" />
+        <span class="brand-text">
+          <span class="brand-title">LotRO Italia</span>
+          <span class="brand-subtitle">Traduzione &amp; Community</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <a class="nav-link" href="../canone-e-moduli/">Canone &amp; Moduli</a>
+        <a class="nav-link" href="../glossario-lotro/">Glossario</a>
+        <a class="nav-link" href="../comandi-chat/">Comandi /</a>
+        <a class="nav-link" href="../guida-installazione/">Guida &amp; FAQ</a>
+        <a class="nav-link is-active" href="./" aria-current="page">La Storia</a>
+        <a class="nav-link" href="../trasparenza-e-privacy/">Trasparenza &amp; Privacy</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-discord btn-sm header-desktop-cta" href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a id="header-download-btn" class="btn btn-primary btn-sm" href="https://github.com/dylantorresin/vesper-lotro-patcher/releases/download/v1.7.2/Vesper.LotRO.Patcher_1.7.2_x64-setup.exe">Scarica</a>
+        <button id="mobile-menu-btn" class="icon-btn mobile-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Apri menu di navigazione">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <nav aria-label="Menu mobile">
+          <a class="mobile-nav-link" href="../">Home &amp; Download</a>
+          <a class="mobile-nav-link" href="../canone-e-moduli/">Canone &amp; Moduli</a>
+          <a class="mobile-nav-link" href="../glossario-lotro/">Glossario V3.4</a>
+          <a class="mobile-nav-link" href="../comandi-chat/">Comandi Chat /</a>
+          <a class="mobile-nav-link" href="../guida-installazione/">Guida &amp; FAQ</a>
+          <a class="mobile-nav-link" href="./">La Storia</a>
+          <a class="mobile-nav-link" href="../trasparenza-e-privacy/">Trasparenza &amp; Privacy</a>
+        </nav>
+        <div class="mobile-nav-ctas">
+          <a class="btn btn-discord" href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Community Discord</a>
+          <a class="btn btn-primary" href="https://github.com/dylantorresin/vesper-lotro-patcher/releases/download/v1.7.2/Vesper.LotRO.Patcher_1.7.2_x64-setup.exe">Scarica Patcher (.exe)</a>
+          <a class="btn btn-glass" href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+        </div>
+      </div>
+    </div>
+    <div class="tricolour-rule" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+    <section class="story-hero" aria-labelledby="story-title">
+      <div class="story-hero-backdrop" aria-hidden="true">
+        <img class="story-hero-bg" src="../assets/showcase-chronicle.webp" alt="" width="1200" height="670" fetchpriority="high" />
+        <div class="story-hero-scrim"></div>
+      </div>
+
+      <div class="container story-hero-inner">
+        <nav class="breadcrumbs" aria-label="Percorso pagina">
+          <a href="../">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">La Storia</span>
+        </nav>
+
+        <span class="story-eyebrow">Cronaca del Progetto · Giugno – Dicembre 2026</span>
+        <h1 id="story-title">La Storia di LotRO Italia</h1>
+        <p class="story-hero-lead">
+          «Non si parte mai sapendo tutto il cammino, ma ogni passo apre la strada al successivo.»<br />
+          Dal primo esperimento su un file <span class="mono">.dat</span> a un'app nativa Windows su Microsoft Store: ecco il viaggio che ha portato la Terra di Mezzo nella nostra lingua.
+        </p>
+
+        <div class="story-kpi-strip" aria-label="Numeri del viaggio">
+          <div class="story-kpi">
+            <span class="story-kpi-value" data-count-to="176">176</span>
+            <span class="story-kpi-label">Giorni di viaggio</span>
+          </div>
+          <div class="story-kpi">
+            <span class="story-kpi-value" data-count-to="824166">824.166</span>
+            <span class="story-kpi-label">Righe di gioco gestite</span>
+          </div>
+          <div class="story-kpi">
+            <span class="story-kpi-value" data-count-to="61">61</span>
+            <span class="story-kpi-label">Tappe nel changelog</span>
+          </div>
+          <div class="story-kpi">
+            <span class="story-kpi-value" data-count-to="100" data-count-suffix="%">100%</span>
+            <span class="story-kpi-label">Gratuito &amp; Community</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="story-chapters-bar" aria-label="Atti della cronaca">
+      <div class="container story-chapters-inner">
+        <a class="story-chapter-pill is-active" href="#atto-1" data-act="atto-1">Atto I · La Scintilla</a>
+        <a class="story-chapter-pill" href="#atto-2" data-act="atto-2">Atto II · Svolta V2</a>
+        <a class="story-chapter-pill" href="#atto-3" data-act="atto-3">Atto III · La Community</a>
+        <a class="story-chapter-pill" href="#atto-4" data-act="atto-4">Atto IV · Oggi</a>
+      </div>
+      <div class="story-progress-track" aria-hidden="true">
+        <div id="story-progress-bar" class="story-progress-bar"></div>
+      </div>
+    </nav>
+
+    <section id="story-timeline" class="section story-timeline-section" aria-label="Cronologia storica del progetto">
+      <div class="container">
+        <div class="story-timeline-wrap">
+          <div class="story-rail" aria-hidden="true">
+            <div id="story-rail-fill" class="story-rail-fill"></div>
+          </div>
+
+          <!-- ATTO I -->
+          <div id="atto-1" class="story-act-header" data-act-target="atto-1">
+            <span class="story-act-kicker">Atto I · Giugno – Settembre 2026</span>
+            <h2>La Scintilla</h2>
+            <p>Le prime notti a decifrare gli archivi di gioco e la nascita della casa italiana su Discord.</p>
+          </div>
+
+          <article class="story-node story-node-left">
+            <span class="story-dot" aria-hidden="true"><span>01</span></span>
+            <div class="story-card">
+              <div class="story-card-meta">
+                <span class="story-date">18–22 Giugno 2026</span>
+                <span class="story-badge story-badge-gold">Origini · pre-0.1 → 0.4 Alpha</span>
+              </div>
+              <h3>Decifrare la Terra di Mezzo</h3>
+              <p>
+                Tutto comincia studiando da zero la struttura binaria di <span class="mono">client_local_English.dat</span>: alberi B-Tree, subfile <span class="mono">0x25</span>, frammenti UTF-16LE e argomenti dinamici.
+              </p>
+              <ul class="story-points">
+                <li><strong>Primo prototipo funzionante:</strong> estrattore, pipeline iniziale e primo test reale con 185 testi UI applicati senza crash.</li>
+                <li><strong>Il primo Glossario (553 termini):</strong> nascono le scelte fondanti come <em>Scassinatore</em>, <em>Guardiano</em>, <em>Impresa</em>, <em>Maestro del Sapere</em> e <em>Custode delle Rune</em>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="story-node story-node-right">
+            <span class="story-dot" aria-hidden="true"><span>02</span></span>
+            <div class="story-card">
+              <div class="story-card-meta">
+                <span class="story-date">26–28 Agosto 2026</span>
+                <span class="story-badge story-badge-slate">Motore · 0.1 → 0.4 Beta</span>
+              </div>
+              <h3>Il Primo Avvio in Italiano</h3>
+              <p>
+                Dalla riga di comando si passa al primo eseguibile autonomo per Windows con rilevamento automatico di Steam e del launcher ufficiale.
+              </p>
+              <ul class="story-points">
+                <li><strong>Ciclo completo validato in gioco:</strong> superato il bug critico che corrompeva l'indice dei subfile, il client Steam si avvia finalmente con l'italiano a schermo.</li>
+                <li><strong>Rollback sicuro fin dal giorno uno:</strong> ogni prova viene progettata per tornare in qualsiasi momento all'inglese originale senza riscaricare il gioco.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="story-node story-node-left">
+            <span class="story-dot" aria-hidden="true"><span>03</span></span>
+            <div class="story-card">
+              <div class="story-card-meta">
+                <span class="story-date">1–4 Settembre 2026</span>
+                <span class="story-badge story-badge-emerald">Community · 0.5 → 0.7</span>
+              </div>
+              <h3>Nasce la Casa su Discord</h3>
+              <p>
+                Il progetto smette di essere un esperimento solitario e apre le porte ai giocatori italiani: nascono il server Discord <strong>LotRO Italia</strong> e i primi canali di segnalazione e traduzione.
+              </p>
+              <ul class="story-points">
+                <li><strong>Flusso a bozze e contesto:</strong> i primi collaboratori iniziano a rivedere le frasi vedendo tutte le righe vicine dello stesso dialogo o missione.</li>
+                <li><strong>Installazione semplificata:</strong> un solo programma unificato, barra di avanzamento chiara e backup automatico locale.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- ATTO II -->
+          <div id="atto-2" class="story-act-header" data-act-target="atto-2">
+            <span class="story-act-kicker">Atto II · 20–22 Novembre 2026</span>
+            <h2>La Rinascita V2</h2>
+            <p>La riscrittura integrale in Rust 64-bit, la copertura al 100% e l'incontro che cambia la rotta.</p>
+          </div>
+
+          <article class="story-node story-node-right">
+            <span class="story-dot" aria-hidden="true"><span>04</span></span>
+            <div class="story-card">
+              <div class="story-card-meta">
+                <span class="story-date">20 Novembre 2026</span>
+                <span class="story-badge story-badge-gold">Svolta V2 · Milestone M0–M4</span>
+              </div>
+              <h3>Zero Vecchie DLL: Motore Nativo Rust &amp; 100% Tradotto</h3>
+              <p>
+                Le vecchie dipendenze 32-bit vengono abbandonate per sempre. Nasce l'architettura V2: un motore binario nativo scritto in <strong>Rust 64-bit</strong> con app desktop leggera <strong>Tauri v2</strong>.
+              </p>
+              <ul class="story-points">
+                <li><strong>Copertura totale di U50.2:</strong> 823.339 righe verificate bit-a-bit (520.504 chiavi uniche tradotte, 0 errori strutturali sui tag di gioco).</li>
+                <li><strong>Nasce Vesper Translate Hub:</strong> piattaforma condivisa e protetta integrata nel Patcher per permettere ai traduttori di collaborare e testare le bozze dal vivo.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="story-node story-node-left">
+            <span class="story-dot" aria-hidden="true"><span>05</span></span>
+            <div class="story-card">
+              <div class="story-card-meta">
+                <span class="story-date">22 Novembre 2026</span>
+                <span class="story-badge story-badge-slate">Lancio · v1.0.0 &amp; r2–r4</span>
+              </div>
+              <h3>Vesper LotRO Patcher 1.0.0 &amp; Comandi Protetti</h3>
+              <p>
+                Esce la prima release pubblica <strong>1.0.0</strong> insieme alle revisioni rapide <span class="mono">r2–r4</span> guidate dai primi feedback in gioco dei giocatori.
+              </p>
+              <ul class="story-points">
+                <li><strong>Caccia ai testi troncati:</strong> quasi 600 etichette di pulsanti e schede vengono accorciate su misura dell'interfaccia di LOTRO.</li>
+                <li><strong>Comandi chat <span class="mono">/</span> in salvo:</strong> tutti i comandi slash e gli emote restano compatibili in inglese così macro e guide funzionano sempre.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- ANEDDOTO FREEMONT -->
+          <aside class="story-anecdote" aria-label="Aneddoto dietro le quinte: l'incontro con Freemont">
+            <div class="story-anecdote-inner">
+              <span class="story-anecdote-kicker">Dietro le quinte · 22 novembre 2026</span>
+              <h3>«Eh, ci stavo lavorando pure io da mesi!»</h3>
+              <p class="story-anecdote-quote">
+                Appena uscita la <strong>1.0.0</strong> funzionante in gioco, tutto contento ho scritto a <strong>Freemont</strong> per dirgli che ce l'avevamo finalmente fatta. La sua risposta è stata immediata: <em>«Eh, ci stavo lavorando pure io da mesi!»</em> — una risata memorabile (a saperlo prima!) che ha unito due cammini paralleli sotto lo stesso tetto.
+              </p>
+              <p class="story-anecdote-note">
+                Da quel messaggio è nata la sinergia che ha portato migliaia di correzioni letterarie, l'allineamento rigoroso ai nomi storici italiani e il più grande salto di qualità dell'intero progetto.
+              </p>
+            </div>
+          </aside>
+
+          <!-- ATTO III -->
+          <div id="atto-3" class="story-act-header" data-act-target="atto-3">
+            <span class="story-act-kicker">Atto III · 23–28 Novembre 2026</span>
+            <h2>La Lingua Viva e i Moduli</h2>
+            <p>La revisione collettiva, i contenuti grafici e video in un clic e la nascita di lotroitalia.it.</p>
+          </div>
+
+          <article class="story-node story-node-right">
+            <span class="story-dot" aria-hidden="true"><span>06</span></span>
+            <div class="story-card">
+              <div class="story-card-meta">
+                <span class="story-date">23–25 Novembre 2026</span>
+                <span class="story-badge story-badge-emerald">Community · r5–r6 &amp; v1.5.0</span>
+              </div>
+              <h3>Oltre 535.000 Righe Rifinite Insieme</h3>
+              <p>
+                Con la spinta di <strong>Freemont</strong> e della squadra su <strong>Vesper Translate Hub</strong>, la traduzione compie un salto enorme in naturalezza e coerenza.
+              </p>
+              <ul class="story-points">
+                <li><strong>Revisione su scala epica:</strong> oltre 535.000 righe affinate, 1.700+ refusi risolti (addio <em>fronzoli</em> in Grafica Avanzata!) e i primi 1.550+ titoli adattati al genere.</li>
+                <li><strong>Glossario collaborativo in-app:</strong> ogni traduttore può proporre nuove voci o correggere termini direttamente dall'interfaccia con approvazione dei revisori.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="story-node story-node-left">
+            <span class="story-dot" aria-hidden="true"><span>07</span></span>
+            <div class="story-card">
+              <div class="story-card-meta">
+                <span class="story-date">26–28 Novembre 2026</span>
+                <span class="story-badge story-badge-gold">Moduli &amp; Canone · v1.6.x, r7–r9</span>
+              </div>
+              <h3>Schermate, Mappe, Video &amp; Nasce lotroitalia.it</h3>
+              <p>
+                Non più solo testi: il Patcher diventa modulare e completamente compatibile con Steam e Windows senza bisogno di privilegi Amministratore né riscaricamenti.
+              </p>
+              <ul class="story-points">
+                <li><strong>Contenuti visivi in 1 clic:</strong> 11/11 schermate di caricamento (100%), le prime 36 mappe regionali e 55/85 filmati sottotitolati in italiano.</li>
+                <li><strong>Canone Alliata/Principe &amp; Portale Web:</strong> bonifica storica su 2.285 testi con il <strong>Glossario V3.2</strong> e inaugurazione del sito ufficiale <strong>lotroitalia.it</strong>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- ATTO IV -->
+          <div id="atto-4" class="story-act-header" data-act-target="atto-4">
+            <span class="story-act-kicker">Atto IV · 29 Novembre – 11 Dicembre 2026</span>
+            <h2>Maturità &amp; Store Ufficiale</h2>
+            <p>Grammatica dinamica in tempo reale, patch day senza attese e arrivo sul Microsoft Store.</p>
+          </div>
+
+          <article class="story-node story-node-right">
+            <span class="story-dot" aria-hidden="true"><span>08</span></span>
+            <div class="story-card">
+              <div class="story-card-meta">
+                <span class="story-date">29 Novembre 2026</span>
+                <span class="story-badge story-badge-slate">Grammatica · v1.7.0 &amp; r10</span>
+              </div>
+              <h3>Italiano Dinamico M/F &amp; Aggiornamenti Lampo</h3>
+              <p>
+                La traduzione fa il salto tecnico più raffinato: il motore binario impara a gestire i puntatori grammaticali nativi del gioco per accordare l'italiano in tempo reale.
+              </p>
+              <ul class="story-points">
+                <li><strong>Accordi automatici per personaggio:</strong> stati di combattimento (<em>Stordito/Stordita</em>), imprese, reputazione, 112 gradi di artigianato e articoli su notifiche e oggetti.</li>
+                <li><strong>Riconciliazione post-patch in secondi:</strong> dopo un aggiornamento di Standing Stone Games, il Patcher ripara solo i subfile toccati proteggendo le novità EN.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="story-node story-node-left">
+            <span class="story-dot" aria-hidden="true"><span>09</span></span>
+            <div class="story-card">
+              <div class="story-card-meta">
+                <span class="story-date">2 Dicembre 2026</span>
+                <span class="story-badge story-badge-emerald">Microsoft Store · v1.7.1 &amp; U50.3</span>
+              </div>
+              <h3>Vesper Launcher è su Microsoft Store</h3>
+              <p>
+                Il cerchio si chiude con il traguardo più atteso dai giocatori Windows: l'approvazione e la pubblicazione ufficiale sullo Store Microsoft insieme al supporto immediato per <strong>Update 50.3</strong>.
+              </p>
+              <ul class="story-points">
+                <li><strong>Installazione senza SmartScreen:</strong> <strong>Vesper Launcher</strong> arriva sullo Store con aggiornamenti automatici gestiti da Windows, affiancato al classico <span class="mono">.exe</span>.</li>
+                <li><strong>Ecosistema completo:</strong> pacchetto già allineato a <span class="mono">U50.3</span> e monitoraggio automatico delle news ufficiali SSG tradotte in italiano su Discord.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="story-node story-node-right">
+            <span class="story-dot" aria-hidden="true"><span>10</span></span>
+            <div class="story-card">
+              <div class="story-card-meta">
+                <span class="story-date">8–11 Dicembre 2026</span>
+                <span class="story-badge story-badge-gold">U50.4 &amp; V3.4 · v1.7.2</span>
+              </div>
+              <h3>Update 50.4, Hardening Windows &amp; Glossario V3.4</h3>
+              <p>
+                Arriva la patch ufficiale <strong>Update 50.4</strong> con il Festival di Yule 2026, mentre il client Windows riceve nuove protezioni anti-permessi e il glossario compie il salto più grande verso il canone classico.
+              </p>
+              <ul class="story-points">
+                <li><strong>Copertura <span class="mono">U50.4 r1</span>:</strong> <strong>717.943</strong> righe tradotte su <strong>824.166</strong> totali, con 392 nuove stringhe validate di Dimora d'Inverno e delle Lande di Etten.</li>
+                <li><strong>Patcher <span class="mono">v1.7.2</span> &amp; Glossario V3.4:</strong> controllo permessi Windows con sblocco automatico <span class="mono">Read-Only</span> su <span class="mono">.dat</span> e riavvio amministratore guidato; <strong>Glossario V3.4</strong> potenziato a <strong>856 voci</strong> verificate sulle tabelle AIST del canone Alliata/Principe, navigabile online con caricamento progressivo.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story-evolution-section" aria-labelledby="evolution-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="evolution-title">Ieri vs Oggi: quanto è cambiato in 6 mesi</h2>
+          <p class="section-sub">Il confronto diretto tra i primi prototipi di giugno e ciò che oggi trovi in un clic su Windows.</p>
+        </div>
+
+        <div class="story-evolution-grid">
+          <article class="story-evolution-card is-before">
+            <span class="story-evo-tag">Giugno 2026 · Prima Alpha</span>
+            <h3>L'esperimento da riga di comando</h3>
+            <ul>
+              <li><strong>Motore:</strong> script sperimentali legati a vecchie librerie 32-bit esterne.</li>
+              <li><strong>Copertura:</strong> primi 185 testi UI di prova per verificare che il client non andasse in crash.</li>
+              <li><strong>Installazione:</strong> passaggi manuali da terminale senza rilevamento automatico di Steam.</li>
+              <li><strong>Testi &amp; Media:</strong> nessuna grammatica di genere, nessuna schermata, mappa o video tradotto.</li>
+            </ul>
+          </article>
+
+          <article class="story-evolution-card is-now">
+            <span class="story-evo-tag">Dicembre 2026 · Versione Attuale</span>
+            <h3>Piattaforma completa su Microsoft Store</h3>
+            <ul>
+              <li><strong>Motore:</strong> nativo <strong>Rust 64-bit</strong> + <strong>Tauri v2</strong>, swap atomico e Update Guard.</li>
+              <li><strong>Copertura:</strong> <strong>717.943</strong> righe tradotte in canone Alliata/Principe (<span class="mono">U50.4 r1</span> · <span class="mono">Glossario V3.4</span>, 856 voci).</li>
+              <li><strong>Installazione:</strong> 1 clic su <strong>Microsoft Store</strong> (zero SmartScreen) o installer <span class="mono">.exe</span> con discovery multi-disco.</li>
+              <li><strong>Testi &amp; Media:</strong> accordi dinamici Maschile/Femminile, 11/11 schermate, 36 mappe, 55 video e notizie SSG live.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="Il viaggio continua">
+      <div class="container">
+        <div class="community-banner">
+          <div class="community-intro">
+            <img class="mascot-img-lg" src="../assets/vesper-mascot.png" alt="Mascotte Vesper LotRO Patcher" width="64" height="64" loading="lazy" />
+            <div>
+              <h2>Il viaggio continua — capitolo dopo capitolo</h2>
+              <p>La traduzione è già allineata a <strong>Update 50.4</strong> e al <strong>Glossario V3.4</strong> (856 voci): continuiamo a rifinire i testi con la squadra su Hub e ad ampliare mappe e filmati in italiano. Vuoi partecipare o provare subito l'ultima versione?</p>
+            </div>
+          </div>
+
+          <div class="community-ctas">
+            <a class="btn btn-primary" href="https://apps.microsoft.com/detail/9PFPC326XMBF" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
+            <a class="btn btn-glass" href="https://github.com/dylantorresin/vesper-lotro-patcher/releases/download/v1.7.2/Vesper.LotRO.Patcher_1.7.2_x64-setup.exe">Scarica .exe (v1.7.2)</a>
+            <a class="btn btn-discord" href="https://discord.gg/KpAYHHsrzV" target="_blank" rel="noopener noreferrer">Unisciti su Discord</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">LOTRO Italia · Progetto fan-made gratuito e non affiliato a Standing Stone Games / Middle-earth Enterprises.</p>
+      <div class="footer-links">
+        <a href="../guida-installazione/">Guida &amp; FAQ</a>
+        <a href="../canone-e-moduli/">Canone &amp; Moduli</a>
+        <a href="../glossario-lotro/">Glossario V3.4</a>
+        <a href="../comandi-chat/">Comandi /</a>
+        <a href="./">La Storia</a>
+        <a href="../trasparenza-e-privacy/">Trasparenza &amp; Privacy</a>
+        <a href="https://github.com/dylantorresin/vesper-lotro-patcher/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/dylantorresin/vesper-lotro-patcher/blob/main/CHANGELOG-TRADUZIONE.md" target="_blank" rel="noopener noreferrer">Changelog Traduzione</a>
+        <a href="https://github.com/dylantorresin/vesper-lotro-patcher/blob/main/CHANGELOG-PATCHER.md" target="_blank" rel="noopener noreferrer">Changelog Patcher</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
